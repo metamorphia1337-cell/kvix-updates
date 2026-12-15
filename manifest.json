@@ -2,8 +2,7 @@
   "mods": [
     {
       "name": "kvix-1.0.4.jar",
-      "url": "https://raw.githubusercontent.com/USERNAME/kvix-updates/main/kvix-1.0.4.jar",
-      "parts": 13,
+      "url": "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.4/kvix-1.0.4.jar",
       "replace": ["kvix-"]
     },
     {
