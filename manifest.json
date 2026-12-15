@@ -1,0 +1,15 @@
+{
+  "mods": [
+    {
+      "name": "kvix-1.0.4.jar",
+      "url": "https://raw.githubusercontent.com/USERNAME/kvix-updates/main/kvix-1.0.4.jar",
+      "parts": 13,
+      "replace": ["kvix-"]
+    },
+    {
+      "name": "IAS-9.0.8+26.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/cudtvDnd/versions/GseYYTDa/IAS-9.0.8%2B26.2-fabric.jar",
+      "replace": ["IAS-"]
+    }
+  ]
+}
