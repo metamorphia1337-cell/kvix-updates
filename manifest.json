@@ -1,8 +1,8 @@
 {
   "mods": [
     {
-      "name": "kvix-1.0.10.jar",
-      "url": "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.10/kvix-1.0.10.jar",
+      "name": "kvix-1.0.11.jar",
+      "url": "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.11/kvix-1.0.11.jar",
       "replace": ["kvix-"]
     },
     {
