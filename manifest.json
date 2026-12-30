@@ -1,13 +1,17 @@
 {
   "mods": [
     {
-      "name": "kvix-1.0.11.jar",
-      "url": "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.11/kvix-1.0.11.jar",
+      "name": "kvix-1.0.12.jar",
+      "url": "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.12/kvix-1.0.12.jar",
+      "size": 97097808,
+      "sha256": "f8456ad3e5f3e470b18de495200e77a42a5b9b60f2f69e710d44f905c91898b0",
       "replace": ["kvix-"]
     },
     {
       "name": "IAS-9.0.8+26.2-fabric.jar",
       "url": "https://cdn.modrinth.com/data/cudtvDnd/versions/GseYYTDa/IAS-9.0.8%2B26.2-fabric.jar",
+      "size": 323128,
+      "sha256": "788ed5a3c5105f73cc6bba92547a4908029d04ca4e73ffdd552329bda124194c",
       "replace": ["IAS-"]
     }
   ]
