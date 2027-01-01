@@ -1,18 +1,22 @@
 {
-  "mods": [
-    {
-      "name": "kvix-1.0.13.jar",
-      "url": "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.13/kvix-1.0.13.jar",
-      "size": 97124288,
-      "sha256": "81accab61d29ff6716eb8e5ecd8faf68b41b99cf607e4b7696790bddfcb1b5da",
-      "replace": ["kvix-"]
-    },
-    {
-      "name": "IAS-9.0.8+26.2-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/cudtvDnd/versions/GseYYTDa/IAS-9.0.8%2B26.2-fabric.jar",
-      "size": 323128,
-      "sha256": "788ed5a3c5105f73cc6bba92547a4908029d04ca4e73ffdd552329bda124194c",
-      "replace": ["IAS-"]
-    }
-  ]
+    "mods":  [
+                 {
+                     "name":  "kvix-1.0.14.jar",
+                     "url":  "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.14/kvix-1.0.14.jar",
+                     "size":  97126219,
+                     "sha256":  "d2eac429db90cb6b45d7c2b19b9d6f5482fc49549610d0de40c682d15f0d9e18",
+                     "replace":  [
+                                     "kvix-"
+                                 ]
+                 },
+                 {
+                     "name":  "IAS-9.0.8+26.2-fabric.jar",
+                     "url":  "https://cdn.modrinth.com/data/cudtvDnd/versions/GseYYTDa/IAS-9.0.8%2B26.2-fabric.jar",
+                     "size":  323128,
+                     "sha256":  "788ed5a3c5105f73cc6bba92547a4908029d04ca4e73ffdd552329bda124194c",
+                     "replace":  [
+                                     "IAS-"
+                                 ]
+                 }
+             ]
 }
