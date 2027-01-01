@@ -4,8 +4,8 @@
       "name": "kvix-1.0.17.jar",
       "url": "https://raw.githubusercontent.com/metamorphia1337-cell/kvix-updates/main/kvix-1.0.17.jar",
       "parts": 10,
-      "size": 97141397,
-      "sha256": "b5625d1cac02aab9cfdf2cdade3ff6cd9658163ed787f1e6e7d08ade67ecbce5",
+      "size": 97130895,
+      "sha256": "0cf19f7e54e458c0766f56acc030c0aca421583c346dccc0749f8514ed7855ef",
       "replace": ["kvix-"]
     },
     {
