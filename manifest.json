@@ -1,10 +1,10 @@
 {
     "mods":  [
                  {
-                     "name":  "kvix-1.0.15.jar",
-                     "url":  "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.15/kvix-1.0.15.jar",
-                     "size":  97128711,
-                     "sha256":  "849af8351d45ca2cccc3cc208d52ebf15f53a6c3ee88a6e34197ad8653ce2c34",
+                     "name":  "kvix-1.0.16.jar",
+                     "url":  "https://github.com/metamorphia1337-cell/kvix-updates/releases/download/v1.0.16/kvix-1.0.16.jar",
+                     "size":  97129427,
+                     "sha256":  "55a50f81dc40737b090de66eeac9b5c82ac3b52ad58bcb2088e5126b1662e1ad",
                      "replace":  [
                                      "kvix-"
                                  ]
