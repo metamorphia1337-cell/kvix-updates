@@ -4,16 +4,20 @@
       "name": "kvix-1.0.17.jar",
       "url": "https://raw.githubusercontent.com/metamorphia1337-cell/kvix-updates/main/kvix-1.0.17.jar",
       "parts": 10,
-      "size": 97130895,
-      "sha256": "0cf19f7e54e458c0766f56acc030c0aca421583c346dccc0749f8514ed7855ef",
-      "replace": ["kvix-"]
+      "size": 97130898,
+      "sha256": "3f96eff38197510c3079342a5d9267272fb0a29e865e3cce15710d8cb2e3bcad",
+      "replace": [
+        "kvix-"
+      ]
     },
     {
       "name": "IAS-9.0.8+26.2-fabric.jar",
       "url": "https://cdn.modrinth.com/data/cudtvDnd/versions/GseYYTDa/IAS-9.0.8%2B26.2-fabric.jar",
       "size": 323128,
       "sha256": "788ed5a3c5105f73cc6bba92547a4908029d04ca4e73ffdd552329bda124194c",
-      "replace": ["IAS-"]
+      "replace": [
+        "IAS-"
+      ]
     }
   ]
 }
